@@ -1,0 +1,6 @@
+/data/
+node_modules/
+site/dist/
+*.log
+.claude/
+.impeccable/
